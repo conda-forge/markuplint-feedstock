@@ -1,5 +1,5 @@
 context:
-  version: "5.7.0"
+  version: "5.8.0"
 
 package:
   name: markuplint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/markuplint/-/markuplint-${{ version }}.tgz
-  sha256: 0c6d42c555e4fdf7f531e565cc962d0bc8a80c64ed4a806bfa4485f8883758ce
+  sha256: 78cf39b5ae094462707c58dcdbb825983a62681b414d3f7fa8bc634c4d1064e9
 
 build:
   number: 0
